@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:14:39Z",
+  "generatedAt": "2026-11-29T01:47:10Z",
   "players": [
     {
       "accountId": 170363,
@@ -256,20 +256,20 @@
     {
       "accountId": 28909483,
       "nickname": "CJIa6blu_Mycop",
-      "battles": 45372,
-      "wins": 27051,
+      "battles": 45375,
+      "wins": 27053,
       "winRate": 59.62,
       "avgDmg": 2231,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 70.99,
-      "global_rating": 10851,
+      "global_rating": 10852,
       "avgExp": 936,
       "maxExp": 2904,
       "maxFrags": 10,
       "masterCount": 131,
-      "vehiclesCount": 264,
-      "fetchedAt": "2026-11-28T10:59:03Z"
+      "vehiclesCount": 265,
+      "fetchedAt": "2026-11-29T01:45:07Z"
     },
     {
       "accountId": 31734601,
@@ -629,7 +629,7 @@
       "maxFrags": 7,
       "masterCount": 29,
       "vehiclesCount": 51,
-      "fetchedAt": "2026-11-27T15:40:52Z"
+      "fetchedAt": "2026-11-29T01:44:02Z"
     },
     {
       "accountId": 260637298,

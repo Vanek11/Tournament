@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:19:08Z",
+  "generatedAt": "2026-11-30T12:32:16Z",
   "players": [
     {
       "accountId": 170363,
@@ -292,20 +292,20 @@
     {
       "accountId": 31960984,
       "nickname": "__NeRV",
-      "battles": 64846,
-      "wins": 32177,
+      "battles": 64855,
+      "wins": 32181,
       "winRate": 49.62,
-      "avgDmg": 1221,
+      "avgDmg": 1222,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 67.53,
-      "global_rating": 6547,
+      "global_rating": 6548,
       "avgExp": 579,
       "maxExp": 3060,
       "maxFrags": 9,
       "masterCount": 126,
       "vehiclesCount": 454,
-      "fetchedAt": "2026-11-28T00:47:30Z"
+      "fetchedAt": "2026-11-30T12:30:27Z"
     },
     {
       "accountId": 33974749,
@@ -418,8 +418,8 @@
     {
       "accountId": 72380096,
       "nickname": "O_k_Y_p_A_n_T",
-      "battles": 25942,
-      "wins": 14136,
+      "battles": 26066,
+      "wins": 14203,
       "winRate": 54.49,
       "avgDmg": 1729,
       "avgFrags": null,
@@ -430,8 +430,8 @@
       "maxExp": 2709,
       "maxFrags": 12,
       "masterCount": 92,
-      "vehiclesCount": 333,
-      "fetchedAt": "2026-11-25T16:16:05Z"
+      "vehiclesCount": 334,
+      "fetchedAt": "2026-11-30T12:30:32Z"
     },
     {
       "accountId": 76905788,
@@ -526,8 +526,8 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32410,
-      "wins": 20956,
+      "battles": 32413,
+      "wins": 20958,
       "winRate": 64.66,
       "avgDmg": 2958,
       "avgFrags": null,
@@ -539,7 +539,7 @@
       "maxFrags": 12,
       "masterCount": 192,
       "vehiclesCount": 264,
-      "fetchedAt": "2026-11-28T19:10:51Z"
+      "fetchedAt": "2026-11-30T12:27:24Z"
     },
     {
       "accountId": 123578506,

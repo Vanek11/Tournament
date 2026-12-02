@@ -1,18 +1,18 @@
 {
   "accountId": 208174535,
   "nickname": "HaIIuJIa",
-  "battles": 4939,
-  "wins": 3024,
-  "winRate": 61.23,
-  "avgDmg": 3153,
+  "battles": 4950,
+  "wins": 3029,
+  "winRate": 61.19,
+  "avgDmg": 3151,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 76.76,
-  "global_rating": 9320,
-  "avgExp": 1078,
+  "hitsPercents": 76.78,
+  "global_rating": 9319,
+  "avgExp": 1077,
   "maxExp": 2727,
   "maxFrags": 7,
   "masterCount": 29,
-  "vehiclesCount": 51,
-  "fetchedAt": "2026-11-29T01:44:02Z"
+  "vehiclesCount": 52,
+  "fetchedAt": "2026-12-02T00:30:52Z"
 }

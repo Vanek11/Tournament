@@ -1,18 +1,18 @@
 {
   "accountId": 23948104,
   "nickname": "BuTaJIuK_u3_IIuTepa",
-  "battles": 40447,
-  "wins": 20616,
+  "battles": 40550,
+  "wins": 20668,
   "winRate": 50.97,
-  "avgDmg": 1228,
+  "avgDmg": 1230,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 68.6,
-  "global_rating": 6714,
-  "avgExp": 612,
+  "hitsPercents": 68.62,
+  "global_rating": 6721,
+  "avgExp": 613,
   "maxExp": 2921,
   "maxFrags": 10,
-  "masterCount": 67,
-  "vehiclesCount": 333,
-  "fetchedAt": "2026-11-25T16:16:44Z"
+  "masterCount": 68,
+  "vehiclesCount": 334,
+  "fetchedAt": "2026-12-02T00:35:30Z"
 }

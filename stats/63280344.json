@@ -1,18 +1,18 @@
 {
   "accountId": 63280344,
   "nickname": "11_vanek_11",
-  "battles": 57653,
-  "wins": 33220,
-  "winRate": 57.62,
+  "battles": 57727,
+  "wins": 33274,
+  "winRate": 57.64,
   "avgDmg": 1880,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 69.47,
-  "global_rating": 9320,
-  "avgExp": 840,
+  "global_rating": 9322,
+  "avgExp": 841,
   "maxExp": 3671,
   "maxFrags": 10,
   "masterCount": 262,
   "vehiclesCount": 508,
-  "fetchedAt": "2026-11-27T03:20:33Z"
+  "fetchedAt": "2026-12-02T00:32:32Z"
 }

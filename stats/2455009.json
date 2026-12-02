@@ -1,18 +1,18 @@
 {
   "accountId": 2455009,
   "nickname": "CHl0C",
-  "battles": 33305,
-  "wins": 18135,
-  "winRate": 54.45,
-  "avgDmg": 1573,
+  "battles": 33328,
+  "wins": 18150,
+  "winRate": 54.46,
+  "avgDmg": 1574,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 59.97,
-  "global_rating": 8101,
+  "hitsPercents": 59.98,
+  "global_rating": 8106,
   "avgExp": 683,
   "maxExp": 3447,
   "maxFrags": 9,
   "masterCount": 137,
   "vehiclesCount": 417,
-  "fetchedAt": "2026-11-28T00:44:49Z"
+  "fetchedAt": "2026-12-02T00:30:57Z"
 }

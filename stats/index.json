@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-02T00:35:32Z",
+  "generatedAt": "2026-12-03T01:12:35Z",
   "players": [
     {
       "accountId": 170363,
       "nickname": "Xsides",
-      "battles": 18059,
-      "wins": 9530,
-      "winRate": 52.77,
+      "battles": 18069,
+      "wins": 9533,
+      "winRate": 52.76,
       "avgDmg": 1338,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 65.56,
-      "global_rating": 7155,
+      "global_rating": 7156,
       "avgExp": 693,
       "maxExp": 2598,
       "maxFrags": 11,
       "masterCount": 54,
-      "vehiclesCount": 273,
-      "fetchedAt": "2026-11-26T01:16:32Z"
+      "vehiclesCount": 276,
+      "fetchedAt": "2026-12-03T01:12:03Z"
     },
     {
       "accountId": 328441,
@@ -71,7 +71,7 @@
       "maxFrags": 10,
       "masterCount": 120,
       "vehiclesCount": 295,
-      "fetchedAt": "2026-11-26T01:13:22Z"
+      "fetchedAt": "2026-12-03T01:10:21Z"
     },
     {
       "accountId": 2455009,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-02T00:30:57Z"
+      "fetchedAt": "2026-12-03T01:09:40Z"
     },
     {
       "accountId": 2682543,
@@ -197,43 +197,43 @@
       "maxFrags": 11,
       "masterCount": 124,
       "vehiclesCount": 187,
-      "fetchedAt": "2026-12-02T00:31:03Z"
+      "fetchedAt": "2026-12-03T01:10:17Z"
     },
     {
       "accountId": 20778095,
       "nickname": "TheVinchester",
-      "battles": 14920,
-      "wins": 8207,
-      "winRate": 55.01,
+      "battles": 14927,
+      "wins": 8214,
+      "winRate": 55.03,
       "avgDmg": 1412,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 74.67,
-      "global_rating": 8163,
+      "global_rating": 8168,
       "avgExp": 653,
       "maxExp": 2942,
       "maxFrags": 10,
       "masterCount": 58,
       "vehiclesCount": 101,
-      "fetchedAt": "2026-11-28T19:12:57Z"
+      "fetchedAt": "2026-12-03T01:11:03Z"
     },
     {
       "accountId": 23948104,
       "nickname": "BuTaJIuK_u3_IIuTepa",
-      "battles": 40550,
-      "wins": 20668,
+      "battles": 40572,
+      "wins": 20680,
       "winRate": 50.97,
-      "avgDmg": 1230,
+      "avgDmg": 1231,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.62,
-      "global_rating": 6721,
+      "global_rating": 6724,
       "avgExp": 613,
       "maxExp": 2921,
       "maxFrags": 10,
       "masterCount": 68,
-      "vehiclesCount": 334,
-      "fetchedAt": "2026-12-02T00:35:30Z"
+      "vehiclesCount": 338,
+      "fetchedAt": "2026-12-03T01:12:33Z"
     },
     {
       "accountId": 24040492,
@@ -251,7 +251,7 @@
       "maxFrags": 12,
       "masterCount": 295,
       "vehiclesCount": 474,
-      "fetchedAt": "2026-11-28T10:58:08Z"
+      "fetchedAt": "2026-12-03T01:08:43Z"
     },
     {
       "accountId": 28909483,
@@ -287,7 +287,7 @@
       "maxFrags": 10,
       "masterCount": 215,
       "vehiclesCount": 315,
-      "fetchedAt": "2026-11-26T01:13:28Z"
+      "fetchedAt": "2026-12-03T01:10:26Z"
     },
     {
       "accountId": 31960984,
@@ -323,7 +323,7 @@
       "maxFrags": 10,
       "masterCount": 200,
       "vehiclesCount": 350,
-      "fetchedAt": "2026-12-02T00:30:26Z"
+      "fetchedAt": "2026-12-03T01:08:37Z"
     },
     {
       "accountId": 48487007,
@@ -364,38 +364,38 @@
     {
       "accountId": 63280344,
       "nickname": "11_vanek_11",
-      "battles": 57727,
-      "wins": 33274,
+      "battles": 57753,
+      "wins": 33289,
       "winRate": 57.64,
-      "avgDmg": 1880,
+      "avgDmg": 1881,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 69.47,
-      "global_rating": 9322,
+      "hitsPercents": 69.46,
+      "global_rating": 9323,
       "avgExp": 841,
       "maxExp": 3671,
       "maxFrags": 10,
       "masterCount": 262,
-      "vehiclesCount": 508,
-      "fetchedAt": "2026-12-02T00:32:32Z"
+      "vehiclesCount": 509,
+      "fetchedAt": "2026-12-03T01:11:12Z"
     },
     {
       "accountId": 67463356,
       "nickname": "CrazylFoxy",
-      "battles": 41512,
-      "wins": 22188,
+      "battles": 41530,
+      "wins": 22198,
       "winRate": 53.45,
       "avgDmg": 1518,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 66.53,
+      "hitsPercents": 66.54,
       "global_rating": 8285,
       "avgExp": 732,
       "maxExp": 2750,
       "maxFrags": 8,
       "masterCount": 106,
-      "vehiclesCount": 386,
-      "fetchedAt": "2026-12-02T00:34:34Z"
+      "vehiclesCount": 390,
+      "fetchedAt": "2026-12-03T01:11:38Z"
     },
     {
       "accountId": 70467784,
@@ -418,20 +418,20 @@
     {
       "accountId": 72380096,
       "nickname": "O_k_Y_p_A_n_T",
-      "battles": 26066,
-      "wins": 14203,
-      "winRate": 54.49,
-      "avgDmg": 1729,
+      "battles": 26097,
+      "wins": 14228,
+      "winRate": 54.52,
+      "avgDmg": 1730,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 65.93,
-      "global_rating": 8474,
+      "hitsPercents": 65.94,
+      "global_rating": 8480,
       "avgExp": 809,
       "maxExp": 2709,
       "maxFrags": 12,
       "masterCount": 92,
-      "vehiclesCount": 334,
-      "fetchedAt": "2026-11-30T12:30:32Z"
+      "vehiclesCount": 335,
+      "fetchedAt": "2026-12-03T01:11:58Z"
     },
     {
       "accountId": 76905788,
@@ -503,7 +503,7 @@
       "maxFrags": 11,
       "masterCount": 216,
       "vehiclesCount": 242,
-      "fetchedAt": "2026-11-28T00:45:16Z"
+      "fetchedAt": "2026-12-03T01:10:31Z"
     },
     {
       "accountId": 115214305,
@@ -521,25 +521,25 @@
       "maxFrags": 10,
       "masterCount": 102,
       "vehiclesCount": 296,
-      "fetchedAt": "2026-12-02T00:35:19Z"
+      "fetchedAt": "2026-12-03T01:12:24Z"
     },
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32433,
-      "wins": 20971,
-      "winRate": 64.66,
-      "avgDmg": 2958,
+      "battles": 32444,
+      "wins": 20982,
+      "winRate": 64.67,
+      "avgDmg": 2957,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 70.37,
-      "global_rating": 11978,
+      "hitsPercents": 70.38,
+      "global_rating": 11979,
       "avgExp": 1158,
       "maxExp": 3563,
       "maxFrags": 12,
       "masterCount": 192,
-      "vehiclesCount": 264,
-      "fetchedAt": "2026-12-02T00:30:21Z"
+      "vehiclesCount": 266,
+      "fetchedAt": "2026-12-03T01:08:32Z"
     },
     {
       "accountId": 123578506,
@@ -562,20 +562,20 @@
     {
       "accountId": 126453902,
       "nickname": "qDanya",
-      "battles": 13082,
-      "wins": 8458,
-      "winRate": 64.65,
-      "avgDmg": 3606,
+      "battles": 13756,
+      "wins": 8897,
+      "winRate": 64.68,
+      "avgDmg": 3579,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 77.64,
-      "global_rating": 11493,
-      "avgExp": 1181,
+      "hitsPercents": 77.57,
+      "global_rating": 11553,
+      "avgExp": 1182,
       "maxExp": 2990,
       "maxFrags": 11,
-      "masterCount": 90,
+      "masterCount": 93,
       "vehiclesCount": 135,
-      "fetchedAt": "2026-11-21T04:23:10Z"
+      "fetchedAt": "2026-12-03T01:08:52Z"
     },
     {
       "accountId": 130831468,
@@ -593,13 +593,13 @@
       "maxFrags": 10,
       "masterCount": 111,
       "vehiclesCount": 172,
-      "fetchedAt": "2026-12-02T00:30:37Z"
+      "fetchedAt": "2026-12-03T01:08:48Z"
     },
     {
       "accountId": 172140333,
       "nickname": "SIXsix",
-      "battles": 11111,
-      "wins": 7010,
+      "battles": 11112,
+      "wins": 7011,
       "winRate": 63.09,
       "avgDmg": 3357,
       "avgFrags": null,
@@ -611,7 +611,7 @@
       "maxFrags": 10,
       "masterCount": 97,
       "vehiclesCount": 157,
-      "fetchedAt": "2026-11-28T00:44:37Z"
+      "fetchedAt": "2026-12-03T01:09:29Z"
     },
     {
       "accountId": 208174535,
@@ -629,7 +629,7 @@
       "maxFrags": 7,
       "masterCount": 29,
       "vehiclesCount": 52,
-      "fetchedAt": "2026-12-02T00:30:52Z"
+      "fetchedAt": "2026-12-03T01:09:35Z"
     },
     {
       "accountId": 260637298,

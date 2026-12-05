@@ -1,10 +1,10 @@
 {
   "accountId": 170363,
   "nickname": "Xsides",
-  "battles": 18069,
-  "wins": 9533,
+  "battles": 18072,
+  "wins": 9535,
   "winRate": 52.76,
-  "avgDmg": 1338,
+  "avgDmg": 1339,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 65.56,
@@ -13,6 +13,6 @@
   "maxExp": 2598,
   "maxFrags": 11,
   "masterCount": 54,
-  "vehiclesCount": 276,
-  "fetchedAt": "2026-12-03T01:12:03Z"
+  "vehiclesCount": 278,
+  "fetchedAt": "2026-12-05T04:52:08Z"
 }

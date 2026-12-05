@@ -1,9 +1,9 @@
 {
   "accountId": 3046685,
   "nickname": "X0POLLIuu",
-  "battles": 84249,
-  "wins": 45553,
-  "winRate": 54.07,
+  "battles": 84275,
+  "wins": 45559,
+  "winRate": 54.06,
   "avgDmg": 1644,
   "avgFrags": null,
   "surviveRate": null,
@@ -14,5 +14,5 @@
   "maxFrags": 10,
   "masterCount": 181,
   "vehiclesCount": 455,
-  "fetchedAt": "2026-11-28T19:13:23Z"
+  "fetchedAt": "2026-12-05T04:51:28Z"
 }

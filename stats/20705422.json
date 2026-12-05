@@ -1,18 +1,18 @@
 {
   "accountId": 20705422,
   "nickname": "kalkylatorWN8_SST",
-  "battles": 14794,
-  "wins": 9405,
-  "winRate": 63.57,
+  "battles": 14806,
+  "wins": 9409,
+  "winRate": 63.55,
   "avgDmg": 3310,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 80.44,
-  "global_rating": 11299,
+  "global_rating": 11300,
   "avgExp": 1174,
   "maxExp": 3273,
   "maxFrags": 11,
-  "masterCount": 124,
-  "vehiclesCount": 187,
-  "fetchedAt": "2026-12-03T01:10:17Z"
+  "masterCount": 125,
+  "vehiclesCount": 188,
+  "fetchedAt": "2026-12-05T14:46:49Z"
 }

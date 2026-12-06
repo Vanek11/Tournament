@@ -1,18 +1,18 @@
 {
   "accountId": 20778095,
   "nickname": "TheVinchester",
-  "battles": 14945,
-  "wins": 8223,
-  "winRate": 55.02,
+  "battles": 14953,
+  "wins": 8229,
+  "winRate": 55.03,
   "avgDmg": 1413,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 74.68,
-  "global_rating": 8168,
-  "avgExp": 653,
+  "hitsPercents": 74.69,
+  "global_rating": 8170,
+  "avgExp": 654,
   "maxExp": 2942,
   "maxFrags": 10,
   "masterCount": 59,
-  "vehiclesCount": 102,
-  "fetchedAt": "2026-12-05T14:47:46Z"
+  "vehiclesCount": 103,
+  "fetchedAt": "2026-12-06T14:45:54Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:41:58Z",
+  "generatedAt": "2026-12-08T05:53:49Z",
   "players": [
     {
       "accountId": 170363,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-05T14:46:42Z"
+      "fetchedAt": "2026-12-08T05:49:37Z"
     },
     {
       "accountId": 2682543,
@@ -143,7 +143,7 @@
       "maxFrags": 10,
       "masterCount": 145,
       "vehiclesCount": 404,
-      "fetchedAt": "2026-12-06T04:26:25Z"
+      "fetchedAt": "2026-12-08T05:53:30Z"
     },
     {
       "accountId": 10961226,
@@ -269,7 +269,7 @@
       "maxFrags": 10,
       "masterCount": 131,
       "vehiclesCount": 267,
-      "fetchedAt": "2026-12-07T04:47:10Z"
+      "fetchedAt": "2026-12-08T05:50:34Z"
     },
     {
       "accountId": 31734601,
@@ -292,20 +292,20 @@
     {
       "accountId": 31960984,
       "nickname": "__NeRV",
-      "battles": 64971,
-      "wins": 32258,
+      "battles": 64978,
+      "wins": 32262,
       "winRate": 49.65,
       "avgDmg": 1222,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 67.55,
-      "global_rating": 6562,
+      "global_rating": 6563,
       "avgExp": 580,
       "maxExp": 3060,
       "maxFrags": 9,
       "masterCount": 127,
       "vehiclesCount": 460,
-      "fetchedAt": "2026-12-06T14:46:46Z"
+      "fetchedAt": "2026-12-08T05:53:04Z"
     },
     {
       "accountId": 33974749,
@@ -413,7 +413,7 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 143,
-      "fetchedAt": "2026-12-07T04:47:43Z"
+      "fetchedAt": "2026-12-08T05:51:37Z"
     },
     {
       "accountId": 72380096,
@@ -503,7 +503,7 @@
       "maxFrags": 11,
       "masterCount": 216,
       "vehiclesCount": 242,
-      "fetchedAt": "2026-12-06T22:07:56Z"
+      "fetchedAt": "2026-12-08T05:49:59Z"
     },
     {
       "accountId": 115214305,

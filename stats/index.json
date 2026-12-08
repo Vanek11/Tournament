@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:53:49Z",
+  "generatedAt": "2026-12-08T17:19:54Z",
   "players": [
     {
       "accountId": 170363,
@@ -71,7 +71,7 @@
       "maxFrags": 10,
       "masterCount": 120,
       "vehiclesCount": 295,
-      "fetchedAt": "2026-12-05T14:46:55Z"
+      "fetchedAt": "2026-12-08T17:17:27Z"
     },
     {
       "accountId": 2455009,
@@ -107,7 +107,7 @@
       "maxFrags": 11,
       "masterCount": 356,
       "vehiclesCount": 811,
-      "fetchedAt": "2026-12-06T14:45:34Z"
+      "fetchedAt": "2026-12-08T17:17:49Z"
     },
     {
       "accountId": 3046685,
@@ -269,7 +269,7 @@
       "maxFrags": 10,
       "masterCount": 131,
       "vehiclesCount": 267,
-      "fetchedAt": "2026-12-08T05:50:34Z"
+      "fetchedAt": "2026-12-08T17:17:43Z"
     },
     {
       "accountId": 31734601,
@@ -382,20 +382,20 @@
     {
       "accountId": 67463356,
       "nickname": "CrazylFoxy",
-      "battles": 41530,
-      "wins": 22198,
-      "winRate": 53.45,
+      "battles": 41540,
+      "wins": 22199,
+      "winRate": 53.44,
       "avgDmg": 1518,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 66.54,
-      "global_rating": 8285,
+      "global_rating": 8283,
       "avgExp": 732,
       "maxExp": 2750,
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 390,
-      "fetchedAt": "2026-12-07T17:40:51Z"
+      "fetchedAt": "2026-12-08T17:18:52Z"
     },
     {
       "accountId": 70467784,
@@ -503,7 +503,7 @@
       "maxFrags": 11,
       "masterCount": 216,
       "vehiclesCount": 242,
-      "fetchedAt": "2026-12-08T05:49:59Z"
+      "fetchedAt": "2026-12-08T17:17:38Z"
     },
     {
       "accountId": 115214305,
@@ -526,9 +526,9 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32466,
-      "wins": 20993,
-      "winRate": 64.66,
+      "battles": 32478,
+      "wins": 21004,
+      "winRate": 64.67,
       "avgDmg": 2957,
       "avgFrags": null,
       "surviveRate": null,
@@ -539,7 +539,7 @@
       "maxFrags": 12,
       "masterCount": 192,
       "vehiclesCount": 268,
-      "fetchedAt": "2026-12-07T04:45:31Z"
+      "fetchedAt": "2026-12-08T17:16:38Z"
     },
     {
       "accountId": 123578506,

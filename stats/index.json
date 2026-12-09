@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:19:54Z",
+  "generatedAt": "2026-12-09T02:59:57Z",
   "players": [
     {
       "accountId": 170363,
@@ -71,7 +71,7 @@
       "maxFrags": 10,
       "masterCount": 120,
       "vehiclesCount": 295,
-      "fetchedAt": "2026-12-08T17:17:27Z"
+      "fetchedAt": "2026-12-09T02:57:37Z"
     },
     {
       "accountId": 2455009,
@@ -287,7 +287,7 @@
       "maxFrags": 10,
       "masterCount": 215,
       "vehiclesCount": 315,
-      "fetchedAt": "2026-12-06T14:45:18Z"
+      "fetchedAt": "2026-12-09T02:57:42Z"
     },
     {
       "accountId": 31960984,
@@ -310,20 +310,20 @@
     {
       "accountId": 33974749,
       "nickname": "_WonderWul_",
-      "battles": 36555,
-      "wins": 21246,
-      "winRate": 58.12,
+      "battles": 36574,
+      "wins": 21253,
+      "winRate": 58.11,
       "avgDmg": 2330,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 73.72,
-      "global_rating": 10193,
+      "global_rating": 10192,
       "avgExp": 907,
       "maxExp": 3215,
       "maxFrags": 10,
       "masterCount": 200,
-      "vehiclesCount": 350,
-      "fetchedAt": "2026-12-07T17:38:33Z"
+      "vehiclesCount": 351,
+      "fetchedAt": "2026-12-09T02:56:54Z"
     },
     {
       "accountId": 48487007,
@@ -539,7 +539,7 @@
       "maxFrags": 12,
       "masterCount": 192,
       "vehiclesCount": 268,
-      "fetchedAt": "2026-12-08T17:16:38Z"
+      "fetchedAt": "2026-12-09T02:56:49Z"
     },
     {
       "accountId": 123578506,

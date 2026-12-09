@@ -1,18 +1,18 @@
 {
   "accountId": 33974749,
   "nickname": "_WonderWul_",
-  "battles": 36555,
-  "wins": 21246,
-  "winRate": 58.12,
+  "battles": 36574,
+  "wins": 21253,
+  "winRate": 58.11,
   "avgDmg": 2330,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 73.72,
-  "global_rating": 10193,
+  "global_rating": 10192,
   "avgExp": 907,
   "maxExp": 3215,
   "maxFrags": 10,
   "masterCount": 200,
-  "vehiclesCount": 350,
-  "fetchedAt": "2026-12-07T17:38:33Z"
+  "vehiclesCount": 351,
+  "fetchedAt": "2026-12-09T02:56:54Z"
 }

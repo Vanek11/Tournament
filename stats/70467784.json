@@ -1,18 +1,18 @@
 {
   "accountId": 70467784,
   "nickname": "ScreamMyNames",
-  "battles": 11741,
-  "wins": 7249,
+  "battles": 11746,
+  "wins": 7252,
   "winRate": 61.74,
-  "avgDmg": 3166,
+  "avgDmg": 3165,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 80.31,
-  "global_rating": 10953,
+  "global_rating": 10954,
   "avgExp": 1064,
   "maxExp": 2847,
   "maxFrags": 10,
   "masterCount": 88,
-  "vehiclesCount": 143,
-  "fetchedAt": "2026-12-08T05:51:37Z"
+  "vehiclesCount": 144,
+  "fetchedAt": "2026-12-10T07:12:32Z"
 }

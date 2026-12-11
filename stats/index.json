@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:09:12Z",
+  "generatedAt": "2026-12-11T18:47:49Z",
   "players": [
     {
       "accountId": 170363,
@@ -22,10 +22,10 @@
     {
       "accountId": 328441,
       "nickname": "Mishgan61",
-      "battles": 67070,
-      "wins": 34903,
+      "battles": 67076,
+      "wins": 34906,
       "winRate": 52.04,
-      "avgDmg": 1742,
+      "avgDmg": 1743,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.36,
@@ -35,7 +35,7 @@
       "maxFrags": 10,
       "masterCount": 135,
       "vehiclesCount": 391,
-      "fetchedAt": "2026-12-11T02:08:14Z"
+      "fetchedAt": "2026-12-11T18:46:57Z"
     },
     {
       "accountId": 1667936,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-08T05:49:37Z"
+      "fetchedAt": "2026-12-11T18:45:08Z"
     },
     {
       "accountId": 2682543,
@@ -112,20 +112,20 @@
     {
       "accountId": 3046685,
       "nickname": "X0POLLIuu",
-      "battles": 84275,
-      "wins": 45559,
+      "battles": 84277,
+      "wins": 45560,
       "winRate": 54.06,
       "avgDmg": 1644,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.92,
-      "global_rating": 8749,
+      "global_rating": 8750,
       "avgExp": 783,
       "maxExp": 3144,
       "maxFrags": 10,
       "masterCount": 181,
-      "vehiclesCount": 455,
-      "fetchedAt": "2026-12-05T04:51:28Z"
+      "vehiclesCount": 456,
+      "fetchedAt": "2026-12-11T18:46:34Z"
     },
     {
       "accountId": 4162197,
@@ -197,7 +197,7 @@
       "maxFrags": 11,
       "masterCount": 125,
       "vehiclesCount": 188,
-      "fetchedAt": "2026-12-11T02:05:29Z"
+      "fetchedAt": "2026-12-11T18:45:14Z"
     },
     {
       "accountId": 20778095,
@@ -238,8 +238,8 @@
     {
       "accountId": 24040492,
       "nickname": "_8888_8888_",
-      "battles": 100012,
-      "wins": 60377,
+      "battles": 100013,
+      "wins": 60378,
       "winRate": 60.37,
       "avgDmg": 2661,
       "avgFrags": null,
@@ -251,7 +251,7 @@
       "maxFrags": 12,
       "masterCount": 295,
       "vehiclesCount": 474,
-      "fetchedAt": "2026-12-06T22:07:07Z"
+      "fetchedAt": "2026-12-11T18:44:08Z"
     },
     {
       "accountId": 28909483,
@@ -269,7 +269,7 @@
       "maxFrags": 10,
       "masterCount": 131,
       "vehiclesCount": 267,
-      "fetchedAt": "2026-12-11T02:06:24Z"
+      "fetchedAt": "2026-12-11T18:45:37Z"
     },
     {
       "accountId": 31734601,
@@ -328,20 +328,20 @@
     {
       "accountId": 48487007,
       "nickname": "Citramon4",
-      "battles": 30422,
-      "wins": 17557,
-      "winRate": 57.71,
-      "avgDmg": 2251,
+      "battles": 30446,
+      "wins": 17573,
+      "winRate": 57.72,
+      "avgDmg": 2252,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 75.64,
-      "global_rating": 9731,
+      "hitsPercents": 75.65,
+      "global_rating": 9733,
       "avgExp": 873,
       "maxExp": 2880,
       "maxFrags": 10,
       "masterCount": 134,
       "vehiclesCount": 238,
-      "fetchedAt": "2026-12-11T02:07:09Z"
+      "fetchedAt": "2026-12-11T18:46:23Z"
     },
     {
       "accountId": 61780962,
@@ -400,8 +400,8 @@
     {
       "accountId": 70467784,
       "nickname": "ScreamMyNames",
-      "battles": 11746,
-      "wins": 7252,
+      "battles": 11754,
+      "wins": 7257,
       "winRate": 61.74,
       "avgDmg": 3165,
       "avgFrags": null,
@@ -413,7 +413,7 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 144,
-      "fetchedAt": "2026-12-10T07:12:32Z"
+      "fetchedAt": "2026-12-11T18:46:12Z"
     },
     {
       "accountId": 72380096,
@@ -431,7 +431,7 @@
       "maxFrags": 12,
       "masterCount": 92,
       "vehiclesCount": 335,
-      "fetchedAt": "2026-12-11T02:08:27Z"
+      "fetchedAt": "2026-12-11T18:47:08Z"
     },
     {
       "accountId": 76905788,
@@ -611,7 +611,7 @@
       "maxFrags": 10,
       "masterCount": 97,
       "vehiclesCount": 159,
-      "fetchedAt": "2026-12-11T02:04:08Z"
+      "fetchedAt": "2026-12-11T18:44:56Z"
     },
     {
       "accountId": 208174535,

@@ -1,10 +1,10 @@
 {
   "accountId": 328441,
   "nickname": "Mishgan61",
-  "battles": 67070,
-  "wins": 34903,
+  "battles": 67076,
+  "wins": 34906,
   "winRate": 52.04,
-  "avgDmg": 1742,
+  "avgDmg": 1743,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 68.36,
@@ -14,5 +14,5 @@
   "maxFrags": 10,
   "masterCount": 135,
   "vehiclesCount": 391,
-  "fetchedAt": "2026-12-11T02:08:14Z"
+  "fetchedAt": "2026-12-11T18:46:57Z"
 }

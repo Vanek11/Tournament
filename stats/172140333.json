@@ -1,18 +1,18 @@
 {
   "accountId": 172140333,
   "nickname": "SIXsix",
-  "battles": 11140,
-  "wins": 7025,
+  "battles": 11143,
+  "wins": 7027,
   "winRate": 63.06,
-  "avgDmg": 3356,
+  "avgDmg": 3355,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 79.36,
+  "hitsPercents": 79.35,
   "global_rating": 10658,
   "avgExp": 1144,
   "maxExp": 3330,
   "maxFrags": 10,
   "masterCount": 97,
   "vehiclesCount": 159,
-  "fetchedAt": "2026-12-10T07:10:52Z"
+  "fetchedAt": "2026-12-11T02:04:08Z"
 }

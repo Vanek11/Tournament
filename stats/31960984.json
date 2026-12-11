@@ -1,18 +1,18 @@
 {
   "accountId": 31960984,
   "nickname": "__NeRV",
-  "battles": 64978,
-  "wins": 32262,
-  "winRate": 49.65,
-  "avgDmg": 1222,
+  "battles": 65017,
+  "wins": 32294,
+  "winRate": 49.67,
+  "avgDmg": 1223,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 67.55,
-  "global_rating": 6563,
+  "global_rating": 6571,
   "avgExp": 580,
   "maxExp": 3060,
   "maxFrags": 9,
   "masterCount": 127,
-  "vehiclesCount": 460,
-  "fetchedAt": "2026-12-08T05:53:04Z"
+  "vehiclesCount": 461,
+  "fetchedAt": "2026-12-11T02:08:20Z"
 }

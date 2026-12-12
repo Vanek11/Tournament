@@ -1,18 +1,18 @@
 {
   "accountId": 67463356,
   "nickname": "CrazylFoxy",
-  "battles": 41540,
-  "wins": 22199,
+  "battles": 41567,
+  "wins": 22213,
   "winRate": 53.44,
   "avgDmg": 1518,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 66.54,
-  "global_rating": 8283,
+  "hitsPercents": 66.55,
+  "global_rating": 8284,
   "avgExp": 732,
   "maxExp": 2750,
   "maxFrags": 8,
   "masterCount": 106,
-  "vehiclesCount": 390,
-  "fetchedAt": "2026-12-08T17:18:52Z"
+  "vehiclesCount": 393,
+  "fetchedAt": "2026-12-12T10:50:15Z"
 }

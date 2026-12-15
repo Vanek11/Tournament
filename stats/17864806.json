@@ -1,18 +1,18 @@
 {
   "accountId": 17864806,
   "nickname": "Aleksey4star",
-  "battles": 37939,
-  "wins": 20445,
-  "winRate": 53.89,
+  "battles": 37947,
+  "wins": 20453,
+  "winRate": 53.9,
   "avgDmg": 1504,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 68.81,
-  "global_rating": 8632,
+  "global_rating": 8633,
   "avgExp": 657,
   "maxExp": 2780,
   "maxFrags": 9,
   "masterCount": 149,
   "vehiclesCount": 315,
-  "fetchedAt": "2026-12-12T10:50:53Z"
+  "fetchedAt": "2026-12-15T09:01:27Z"
 }

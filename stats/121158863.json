@@ -1,9 +1,9 @@
 {
   "accountId": 121158863,
   "nickname": "JIauM",
-  "battles": 32484,
-  "wins": 21007,
-  "winRate": 64.67,
+  "battles": 32493,
+  "wins": 21010,
+  "winRate": 64.66,
   "avgDmg": 2958,
   "avgFrags": null,
   "surviveRate": null,
@@ -13,6 +13,6 @@
   "maxExp": 3563,
   "maxFrags": 12,
   "masterCount": 192,
-  "vehiclesCount": 270,
-  "fetchedAt": "2026-12-13T03:22:33Z"
+  "vehiclesCount": 271,
+  "fetchedAt": "2026-12-15T08:58:47Z"
 }

@@ -1,9 +1,9 @@
 {
   "accountId": 31734601,
   "nickname": "I_WoLf__",
-  "battles": 24768,
-  "wins": 15795,
-  "winRate": 63.77,
+  "battles": 24782,
+  "wins": 15806,
+  "winRate": 63.78,
   "avgDmg": 2917,
   "avgFrags": null,
   "surviveRate": null,
@@ -13,6 +13,6 @@
   "maxExp": 3213,
   "maxFrags": 10,
   "masterCount": 215,
-  "vehiclesCount": 315,
-  "fetchedAt": "2026-12-12T10:48:51Z"
+  "vehiclesCount": 318,
+  "fetchedAt": "2026-12-16T04:03:49Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:26:14Z",
+  "generatedAt": "2026-12-16T23:41:15Z",
   "players": [
     {
       "accountId": 170363,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-16T04:03:31Z"
+      "fetchedAt": "2026-12-16T23:37:37Z"
     },
     {
       "accountId": 2682543,
@@ -197,7 +197,7 @@
       "maxFrags": 11,
       "masterCount": 125,
       "vehiclesCount": 188,
-      "fetchedAt": "2026-12-16T04:03:37Z"
+      "fetchedAt": "2026-12-16T23:37:42Z"
     },
     {
       "accountId": 20778095,
@@ -395,7 +395,7 @@
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 393,
-      "fetchedAt": "2026-12-16T04:05:12Z"
+      "fetchedAt": "2026-12-16T23:40:13Z"
     },
     {
       "accountId": 70467784,
@@ -413,7 +413,7 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 146,
-      "fetchedAt": "2026-12-16T04:04:37Z"
+      "fetchedAt": "2026-12-16T23:39:07Z"
     },
     {
       "accountId": 72380096,
@@ -454,8 +454,8 @@
     {
       "accountId": 89288809,
       "nickname": "New_KPuBou",
-      "battles": 50866,
-      "wins": 30632,
+      "battles": 50871,
+      "wins": 30635,
       "winRate": 60.22,
       "avgDmg": 2628,
       "avgFrags": null,
@@ -467,7 +467,7 @@
       "maxFrags": 13,
       "masterCount": 242,
       "vehiclesCount": 402,
-      "fetchedAt": "2026-12-16T04:04:25Z"
+      "fetchedAt": "2026-12-16T23:38:24Z"
     },
     {
       "accountId": 90586270,
@@ -526,9 +526,9 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32496,
-      "wins": 21012,
-      "winRate": 64.66,
+      "battles": 32509,
+      "wins": 21024,
+      "winRate": 64.67,
       "avgDmg": 2958,
       "avgFrags": null,
       "surviveRate": null,
@@ -538,8 +538,8 @@
       "maxExp": 3563,
       "maxFrags": 12,
       "masterCount": 192,
-      "vehiclesCount": 271,
-      "fetchedAt": "2026-12-16T04:02:49Z"
+      "vehiclesCount": 272,
+      "fetchedAt": "2026-12-16T23:36:28Z"
     },
     {
       "accountId": 123578506,

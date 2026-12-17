@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:33:27Z",
+  "generatedAt": "2026-12-17T21:35:57Z",
   "players": [
     {
       "accountId": 170363,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-16T23:37:37Z"
+      "fetchedAt": "2026-12-17T21:33:20Z"
     },
     {
       "accountId": 2682543,
@@ -197,7 +197,7 @@
       "maxFrags": 11,
       "masterCount": 125,
       "vehiclesCount": 188,
-      "fetchedAt": "2026-12-16T23:37:42Z"
+      "fetchedAt": "2026-12-17T21:33:26Z"
     },
     {
       "accountId": 20778095,
@@ -454,20 +454,20 @@
     {
       "accountId": 89288809,
       "nickname": "New_KPuBou",
-      "battles": 50871,
-      "wins": 30635,
+      "battles": 50878,
+      "wins": 30639,
       "winRate": 60.22,
-      "avgDmg": 2628,
+      "avgDmg": 2629,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 68.84,
+      "hitsPercents": 68.85,
       "global_rating": 11388,
       "avgExp": 1007,
       "maxExp": 3432,
       "maxFrags": 13,
       "masterCount": 242,
       "vehiclesCount": 402,
-      "fetchedAt": "2026-12-17T03:39:06Z"
+      "fetchedAt": "2026-12-17T21:34:12Z"
     },
     {
       "accountId": 90586270,
@@ -490,20 +490,20 @@
     {
       "accountId": 111965257,
       "nickname": "Punisherr",
-      "battles": 35888,
-      "wins": 23873,
-      "winRate": 66.52,
-      "avgDmg": 3881,
+      "battles": 35899,
+      "wins": 23884,
+      "winRate": 66.53,
+      "avgDmg": 3882,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 78.92,
-      "global_rating": 12787,
+      "global_rating": 12788,
       "avgExp": 1293,
       "maxExp": 3617,
       "maxFrags": 11,
       "masterCount": 216,
-      "vehiclesCount": 242,
-      "fetchedAt": "2026-12-17T03:38:06Z"
+      "vehiclesCount": 243,
+      "fetchedAt": "2026-12-17T21:33:44Z"
     },
     {
       "accountId": 115214305,
@@ -526,20 +526,20 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32509,
-      "wins": 21024,
+      "battles": 32518,
+      "wins": 21029,
       "winRate": 64.67,
       "avgDmg": 2958,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 70.38,
-      "global_rating": 11980,
+      "global_rating": 11981,
       "avgExp": 1158,
       "maxExp": 3563,
       "maxFrags": 12,
       "masterCount": 192,
-      "vehiclesCount": 272,
-      "fetchedAt": "2026-12-17T03:36:28Z"
+      "vehiclesCount": 273,
+      "fetchedAt": "2026-12-17T21:32:40Z"
     },
     {
       "accountId": 123578506,

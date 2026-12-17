@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:41:15Z",
+  "generatedAt": "2026-12-17T03:40:59Z",
   "players": [
     {
       "accountId": 170363,
@@ -17,7 +17,7 @@
       "maxFrags": 11,
       "masterCount": 54,
       "vehiclesCount": 278,
-      "fetchedAt": "2026-12-16T04:05:41Z"
+      "fetchedAt": "2026-12-17T03:40:22Z"
     },
     {
       "accountId": 328441,
@@ -35,25 +35,25 @@
       "maxFrags": 10,
       "masterCount": 135,
       "vehiclesCount": 394,
-      "fetchedAt": "2026-12-16T04:05:24Z"
+      "fetchedAt": "2026-12-17T03:40:04Z"
     },
     {
       "accountId": 1667936,
       "nickname": "Weedman_Pro",
-      "battles": 67206,
-      "wins": 34766,
+      "battles": 67229,
+      "wins": 34778,
       "winRate": 51.73,
       "avgDmg": 1377,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 69.1,
       "global_rating": 7182,
-      "avgExp": 717,
+      "avgExp": 718,
       "maxExp": 2942,
       "maxFrags": 9,
-      "masterCount": 135,
+      "masterCount": 136,
       "vehiclesCount": 411,
-      "fetchedAt": "2026-12-16T04:05:53Z"
+      "fetchedAt": "2026-12-17T03:40:34Z"
     },
     {
       "accountId": 2213900,
@@ -94,8 +94,8 @@
     {
       "accountId": 2682543,
       "nickname": "Soind",
-      "battles": 78693,
-      "wins": 45028,
+      "battles": 78718,
+      "wins": 45042,
       "winRate": 57.22,
       "avgDmg": 1602,
       "avgFrags": null,
@@ -105,27 +105,27 @@
       "avgExp": 780,
       "maxExp": 3633,
       "maxFrags": 11,
-      "masterCount": 356,
+      "masterCount": 358,
       "vehiclesCount": 811,
-      "fetchedAt": "2026-12-16T04:04:07Z"
+      "fetchedAt": "2026-12-17T03:38:17Z"
     },
     {
       "accountId": 3046685,
       "nickname": "X0POLLIuu",
-      "battles": 84356,
-      "wins": 45620,
+      "battles": 84376,
+      "wins": 45631,
       "winRate": 54.08,
-      "avgDmg": 1646,
+      "avgDmg": 1647,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.94,
-      "global_rating": 8759,
+      "global_rating": 8761,
       "avgExp": 783,
       "maxExp": 3144,
       "maxFrags": 10,
       "masterCount": 182,
       "vehiclesCount": 457,
-      "fetchedAt": "2026-12-16T04:05:00Z"
+      "fetchedAt": "2026-12-17T03:39:40Z"
     },
     {
       "accountId": 4162197,
@@ -148,8 +148,8 @@
     {
       "accountId": 10961226,
       "nickname": "rHuJIb_9I",
-      "battles": 99082,
-      "wins": 59310,
+      "battles": 99095,
+      "wins": 59318,
       "winRate": 59.86,
       "avgDmg": 1873,
       "avgFrags": null,
@@ -159,15 +159,15 @@
       "avgExp": 900,
       "maxExp": 3338,
       "maxFrags": 11,
-      "masterCount": 518,
-      "vehiclesCount": 620,
-      "fetchedAt": "2026-12-16T04:04:19Z"
+      "masterCount": 519,
+      "vehiclesCount": 621,
+      "fetchedAt": "2026-12-17T03:39:00Z"
     },
     {
       "accountId": 17864806,
       "nickname": "Aleksey4star",
-      "battles": 37947,
-      "wins": 20453,
+      "battles": 37951,
+      "wins": 20456,
       "winRate": 53.9,
       "avgDmg": 1504,
       "avgFrags": null,
@@ -179,7 +179,7 @@
       "maxFrags": 9,
       "masterCount": 149,
       "vehiclesCount": 315,
-      "fetchedAt": "2026-12-16T04:05:18Z"
+      "fetchedAt": "2026-12-17T03:39:58Z"
     },
     {
       "accountId": 20705422,
@@ -215,25 +215,25 @@
       "maxFrags": 10,
       "masterCount": 59,
       "vehiclesCount": 103,
-      "fetchedAt": "2026-12-12T10:49:34Z"
+      "fetchedAt": "2026-12-17T03:39:11Z"
     },
     {
       "accountId": 23948104,
       "nickname": "BuTaJIuK_u3_IIuTepa",
-      "battles": 40898,
-      "wins": 20850,
-      "winRate": 50.98,
-      "avgDmg": 1238,
+      "battles": 40902,
+      "wins": 20848,
+      "winRate": 50.97,
+      "avgDmg": 1239,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.71,
-      "global_rating": 6746,
+      "global_rating": 6744,
       "avgExp": 616,
       "maxExp": 2921,
       "maxFrags": 10,
       "masterCount": 71,
       "vehiclesCount": 343,
-      "fetchedAt": "2026-12-16T04:06:22Z"
+      "fetchedAt": "2026-12-17T03:40:57Z"
     },
     {
       "accountId": 24040492,
@@ -269,7 +269,7 @@
       "maxFrags": 10,
       "masterCount": 131,
       "vehiclesCount": 267,
-      "fetchedAt": "2026-12-16T04:04:01Z"
+      "fetchedAt": "2026-12-17T03:38:12Z"
     },
     {
       "accountId": 31734601,
@@ -287,7 +287,7 @@
       "maxFrags": 10,
       "masterCount": 215,
       "vehiclesCount": 318,
-      "fetchedAt": "2026-12-16T04:03:49Z"
+      "fetchedAt": "2026-12-17T03:38:00Z"
     },
     {
       "accountId": 31960984,
@@ -305,43 +305,43 @@
       "maxFrags": 9,
       "masterCount": 128,
       "vehiclesCount": 461,
-      "fetchedAt": "2026-12-16T04:05:29Z"
+      "fetchedAt": "2026-12-17T03:40:10Z"
     },
     {
       "accountId": 33974749,
       "nickname": "_WonderWul_",
-      "battles": 36593,
-      "wins": 21264,
-      "winRate": 58.11,
+      "battles": 36613,
+      "wins": 21279,
+      "winRate": 58.12,
       "avgDmg": 2330,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 73.72,
-      "global_rating": 10194,
+      "global_rating": 10195,
       "avgExp": 907,
       "maxExp": 3281,
       "maxFrags": 10,
       "masterCount": 200,
       "vehiclesCount": 353,
-      "fetchedAt": "2026-12-16T04:02:55Z"
+      "fetchedAt": "2026-12-17T03:36:33Z"
     },
     {
       "accountId": 48487007,
       "nickname": "Citramon4",
-      "battles": 30501,
-      "wins": 17608,
-      "winRate": 57.73,
+      "battles": 30513,
+      "wins": 17618,
+      "winRate": 57.74,
       "avgDmg": 2255,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 75.66,
-      "global_rating": 9741,
+      "global_rating": 9742,
       "avgExp": 874,
       "maxExp": 2880,
       "maxFrags": 10,
       "masterCount": 134,
       "vehiclesCount": 238,
-      "fetchedAt": "2026-12-16T04:04:49Z"
+      "fetchedAt": "2026-12-17T03:39:29Z"
     },
     {
       "accountId": 61780962,
@@ -359,13 +359,13 @@
       "maxFrags": 11,
       "masterCount": 228,
       "vehiclesCount": 419,
-      "fetchedAt": "2026-12-16T04:06:16Z"
+      "fetchedAt": "2026-12-17T03:40:51Z"
     },
     {
       "accountId": 63280344,
       "nickname": "11_vanek_11",
-      "battles": 57899,
-      "wins": 33379,
+      "battles": 57916,
+      "wins": 33389,
       "winRate": 57.65,
       "avgDmg": 1883,
       "avgFrags": null,
@@ -377,7 +377,7 @@
       "maxFrags": 10,
       "masterCount": 262,
       "vehiclesCount": 511,
-      "fetchedAt": "2026-12-16T04:04:43Z"
+      "fetchedAt": "2026-12-17T03:39:23Z"
     },
     {
       "accountId": 67463356,
@@ -395,7 +395,7 @@
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 393,
-      "fetchedAt": "2026-12-16T23:40:13Z"
+      "fetchedAt": "2026-12-17T03:39:52Z"
     },
     {
       "accountId": 70467784,
@@ -413,25 +413,25 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 146,
-      "fetchedAt": "2026-12-16T23:39:07Z"
+      "fetchedAt": "2026-12-17T03:39:17Z"
     },
     {
       "accountId": 72380096,
       "nickname": "O_k_Y_p_A_n_T",
-      "battles": 26224,
-      "wins": 14297,
+      "battles": 26250,
+      "wins": 14312,
       "winRate": 54.52,
-      "avgDmg": 1730,
+      "avgDmg": 1731,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 65.96,
-      "global_rating": 8484,
+      "global_rating": 8485,
       "avgExp": 810,
       "maxExp": 2709,
       "maxFrags": 12,
       "masterCount": 92,
       "vehiclesCount": 337,
-      "fetchedAt": "2026-12-16T04:05:35Z"
+      "fetchedAt": "2026-12-17T03:40:17Z"
     },
     {
       "accountId": 76905788,
@@ -467,31 +467,31 @@
       "maxFrags": 13,
       "masterCount": 242,
       "vehiclesCount": 402,
-      "fetchedAt": "2026-12-16T23:38:24Z"
+      "fetchedAt": "2026-12-17T03:39:06Z"
     },
     {
       "accountId": 90586270,
       "nickname": "EHoTiK_TToJIoCKyH",
-      "battles": 27073,
-      "wins": 15145,
-      "winRate": 55.94,
+      "battles": 27092,
+      "wins": 15161,
+      "winRate": 55.96,
       "avgDmg": 1898,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 66.22,
-      "global_rating": 9564,
+      "global_rating": 9568,
       "avgExp": 833,
       "maxExp": 2877,
       "maxFrags": 9,
       "masterCount": 134,
       "vehiclesCount": 401,
-      "fetchedAt": "2026-12-16T04:05:47Z"
+      "fetchedAt": "2026-12-17T03:40:28Z"
     },
     {
       "accountId": 111965257,
       "nickname": "Punisherr",
-      "battles": 35886,
-      "wins": 23871,
+      "battles": 35888,
+      "wins": 23873,
       "winRate": 66.52,
       "avgDmg": 3881,
       "avgFrags": null,
@@ -503,25 +503,25 @@
       "maxFrags": 11,
       "masterCount": 216,
       "vehiclesCount": 242,
-      "fetchedAt": "2026-12-16T04:03:55Z"
+      "fetchedAt": "2026-12-17T03:38:06Z"
     },
     {
       "accountId": 115214305,
       "nickname": "Arrow_134",
-      "battles": 34096,
-      "wins": 19332,
+      "battles": 34120,
+      "wins": 19346,
       "winRate": 56.7,
       "avgDmg": 1840,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 73.5,
-      "global_rating": 8933,
+      "global_rating": 8932,
       "avgExp": 878,
       "maxExp": 2898,
       "maxFrags": 10,
       "masterCount": 103,
       "vehiclesCount": 296,
-      "fetchedAt": "2026-12-16T04:06:10Z"
+      "fetchedAt": "2026-12-17T03:40:45Z"
     },
     {
       "accountId": 121158863,
@@ -539,7 +539,7 @@
       "maxFrags": 12,
       "masterCount": 192,
       "vehiclesCount": 272,
-      "fetchedAt": "2026-12-16T23:36:28Z"
+      "fetchedAt": "2026-12-17T03:36:28Z"
     },
     {
       "accountId": 123578506,
@@ -557,7 +557,7 @@
       "maxFrags": 12,
       "masterCount": 115,
       "vehiclesCount": 287,
-      "fetchedAt": "2026-12-13T03:24:34Z"
+      "fetchedAt": "2026-12-17T03:39:35Z"
     },
     {
       "accountId": 126453902,
@@ -575,7 +575,7 @@
       "maxFrags": 11,
       "masterCount": 93,
       "vehiclesCount": 137,
-      "fetchedAt": "2026-12-15T08:59:12Z"
+      "fetchedAt": "2026-12-17T03:36:51Z"
     },
     {
       "accountId": 130831468,
@@ -593,13 +593,13 @@
       "maxFrags": 10,
       "masterCount": 111,
       "vehiclesCount": 173,
-      "fetchedAt": "2026-12-16T04:03:07Z"
+      "fetchedAt": "2026-12-17T03:36:45Z"
     },
     {
       "accountId": 172140333,
       "nickname": "SIXsix",
-      "battles": 11251,
-      "wins": 7106,
+      "battles": 11253,
+      "wins": 7107,
       "winRate": 63.16,
       "avgDmg": 3357,
       "avgFrags": null,
@@ -611,7 +611,7 @@
       "maxFrags": 10,
       "masterCount": 98,
       "vehiclesCount": 159,
-      "fetchedAt": "2026-12-16T04:03:19Z"
+      "fetchedAt": "2026-12-17T03:36:56Z"
     },
     {
       "accountId": 208174535,
@@ -629,7 +629,7 @@
       "maxFrags": 7,
       "masterCount": 29,
       "vehiclesCount": 52,
-      "fetchedAt": "2026-12-16T04:03:25Z"
+      "fetchedAt": "2026-12-17T03:37:04Z"
     },
     {
       "accountId": 260637298,
@@ -647,7 +647,7 @@
       "maxFrags": 9,
       "masterCount": 51,
       "vehiclesCount": 86,
-      "fetchedAt": "2026-12-16T04:05:07Z"
+      "fetchedAt": "2026-12-17T03:39:46Z"
     }
   ]
 }

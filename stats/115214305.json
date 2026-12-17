@@ -1,18 +1,18 @@
 {
   "accountId": 115214305,
   "nickname": "Arrow_134",
-  "battles": 34096,
-  "wins": 19332,
+  "battles": 34120,
+  "wins": 19346,
   "winRate": 56.7,
   "avgDmg": 1840,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 73.5,
-  "global_rating": 8933,
+  "global_rating": 8932,
   "avgExp": 878,
   "maxExp": 2898,
   "maxFrags": 10,
   "masterCount": 103,
   "vehiclesCount": 296,
-  "fetchedAt": "2026-12-16T04:06:10Z"
+  "fetchedAt": "2026-12-17T03:40:45Z"
 }

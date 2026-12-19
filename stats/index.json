@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:50:20Z",
+  "generatedAt": "2026-12-19T19:01:32Z",
   "players": [
     {
       "accountId": 170363,
@@ -413,7 +413,7 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 146,
-      "fetchedAt": "2026-12-19T08:45:20Z"
+      "fetchedAt": "2026-12-19T18:58:29Z"
     },
     {
       "accountId": 72380096,
@@ -526,8 +526,8 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32518,
-      "wins": 21029,
+      "battles": 32529,
+      "wins": 21037,
       "winRate": 64.67,
       "avgDmg": 2958,
       "avgFrags": null,
@@ -539,7 +539,7 @@
       "maxFrags": 12,
       "masterCount": 192,
       "vehiclesCount": 273,
-      "fetchedAt": "2026-12-17T21:32:40Z"
+      "fetchedAt": "2026-12-19T18:56:29Z"
     },
     {
       "accountId": 123578506,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:50:34Z",
+  "generatedAt": "2026-12-19T08:47:05Z",
   "players": [
     {
       "accountId": 170363,
@@ -71,7 +71,7 @@
       "maxFrags": 10,
       "masterCount": 120,
       "vehiclesCount": 295,
-      "fetchedAt": "2026-12-18T08:58:00Z"
+      "fetchedAt": "2026-12-19T08:44:24Z"
     },
     {
       "accountId": 2455009,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-18T02:52:06Z"
+      "fetchedAt": "2026-12-19T08:44:11Z"
     },
     {
       "accountId": 2682543,
@@ -346,20 +346,20 @@
     {
       "accountId": 61780962,
       "nickname": "Hupper",
-      "battles": 48514,
-      "wins": 28832,
-      "winRate": 59.43,
+      "battles": 48523,
+      "wins": 28842,
+      "winRate": 59.44,
       "avgDmg": 2346,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 75.67,
-      "global_rating": 10663,
+      "global_rating": 10664,
       "avgExp": 974,
       "maxExp": 3326,
       "maxFrags": 11,
       "masterCount": 228,
-      "vehiclesCount": 419,
-      "fetchedAt": "2026-12-18T02:55:37Z"
+      "vehiclesCount": 420,
+      "fetchedAt": "2026-12-19T08:46:57Z"
     },
     {
       "accountId": 63280344,
@@ -395,7 +395,7 @@
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 393,
-      "fetchedAt": "2026-12-18T21:22:34Z"
+      "fetchedAt": "2026-12-19T08:45:57Z"
     },
     {
       "accountId": 70467784,
@@ -413,7 +413,7 @@
       "maxFrags": 10,
       "masterCount": 88,
       "vehiclesCount": 146,
-      "fetchedAt": "2026-12-18T21:21:56Z"
+      "fetchedAt": "2026-12-19T08:45:20Z"
     },
     {
       "accountId": 72380096,
@@ -449,7 +449,7 @@
       "maxFrags": 12,
       "masterCount": 83,
       "vehiclesCount": 305,
-      "fetchedAt": "2026-12-18T21:21:32Z"
+      "fetchedAt": "2026-12-19T08:44:55Z"
     },
     {
       "accountId": 89288809,
@@ -490,20 +490,20 @@
     {
       "accountId": 111965257,
       "nickname": "Punisherr",
-      "battles": 35910,
-      "wins": 23887,
+      "battles": 35945,
+      "wins": 23911,
       "winRate": 66.52,
-      "avgDmg": 3881,
+      "avgDmg": 3882,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 78.92,
-      "global_rating": 12788,
+      "global_rating": 12789,
       "avgExp": 1293,
       "maxExp": 3617,
       "maxFrags": 11,
-      "masterCount": 217,
-      "vehiclesCount": 244,
-      "fetchedAt": "2026-12-18T08:58:13Z"
+      "masterCount": 218,
+      "vehiclesCount": 245,
+      "fetchedAt": "2026-12-19T08:44:37Z"
     },
     {
       "accountId": 115214305,
@@ -557,7 +557,7 @@
       "maxFrags": 12,
       "masterCount": 115,
       "vehiclesCount": 287,
-      "fetchedAt": "2026-12-18T15:30:50Z"
+      "fetchedAt": "2026-12-19T08:45:39Z"
     },
     {
       "accountId": 126453902,

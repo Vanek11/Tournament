@@ -1,8 +1,8 @@
 {
   "accountId": 2682543,
   "nickname": "Soind",
-  "battles": 78718,
-  "wins": 45042,
+  "battles": 78726,
+  "wins": 45047,
   "winRate": 57.22,
   "avgDmg": 1602,
   "avgFrags": null,
@@ -14,5 +14,5 @@
   "maxFrags": 11,
   "masterCount": 358,
   "vehiclesCount": 811,
-  "fetchedAt": "2026-12-18T08:58:26Z"
+  "fetchedAt": "2026-12-21T22:17:31Z"
 }

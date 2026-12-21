@@ -1,18 +1,18 @@
 {
   "accountId": 111965257,
   "nickname": "Punisherr",
-  "battles": 35945,
-  "wins": 23911,
+  "battles": 35974,
+  "wins": 23930,
   "winRate": 66.52,
-  "avgDmg": 3882,
+  "avgDmg": 3883,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 78.92,
-  "global_rating": 12789,
+  "global_rating": 12790,
   "avgExp": 1293,
   "maxExp": 3617,
   "maxFrags": 11,
   "masterCount": 218,
   "vehiclesCount": 245,
-  "fetchedAt": "2026-12-19T08:44:37Z"
+  "fetchedAt": "2026-12-21T03:45:12Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:32:23Z",
+  "generatedAt": "2026-12-22T13:05:52Z",
   "players": [
     {
       "accountId": 170363,
@@ -35,7 +35,7 @@
       "maxFrags": 10,
       "masterCount": 135,
       "vehiclesCount": 394,
-      "fetchedAt": "2026-12-22T04:31:34Z"
+      "fetchedAt": "2026-12-22T13:04:42Z"
     },
     {
       "accountId": 1667936,
@@ -125,7 +125,7 @@
       "maxFrags": 10,
       "masterCount": 182,
       "vehiclesCount": 457,
-      "fetchedAt": "2026-12-22T04:31:14Z"
+      "fetchedAt": "2026-12-22T13:04:00Z"
     },
     {
       "accountId": 4162197,
@@ -179,7 +179,7 @@
       "maxFrags": 9,
       "masterCount": 149,
       "vehiclesCount": 315,
-      "fetchedAt": "2026-12-22T04:31:29Z"
+      "fetchedAt": "2026-12-22T13:04:33Z"
     },
     {
       "accountId": 20705422,
@@ -305,7 +305,7 @@
       "maxFrags": 9,
       "masterCount": 128,
       "vehiclesCount": 461,
-      "fetchedAt": "2026-12-22T04:31:40Z"
+      "fetchedAt": "2026-12-22T13:04:49Z"
     },
     {
       "accountId": 33974749,
@@ -485,7 +485,7 @@
       "maxFrags": 9,
       "masterCount": 134,
       "vehiclesCount": 401,
-      "fetchedAt": "2026-12-22T04:31:55Z"
+      "fetchedAt": "2026-12-22T13:05:11Z"
     },
     {
       "accountId": 111965257,
@@ -647,7 +647,7 @@
       "maxFrags": 9,
       "masterCount": 51,
       "vehiclesCount": 86,
-      "fetchedAt": "2026-12-22T04:31:19Z"
+      "fetchedAt": "2026-12-22T13:04:16Z"
     }
   ]
 }

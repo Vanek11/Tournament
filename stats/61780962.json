@@ -1,10 +1,10 @@
 {
   "accountId": 61780962,
   "nickname": "Hupper",
-  "battles": 48561,
+  "battles": 48562,
   "wins": 28860,
   "winRate": 59.43,
-  "avgDmg": 2346,
+  "avgDmg": 2345,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 75.66,
@@ -14,5 +14,5 @@
   "maxFrags": 11,
   "masterCount": 228,
   "vehiclesCount": 422,
-  "fetchedAt": "2026-12-22T04:32:16Z"
+  "fetchedAt": "2026-12-23T00:54:05Z"
 }

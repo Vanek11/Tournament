@@ -1,9 +1,9 @@
 {
   "accountId": 10961226,
   "nickname": "rHuJIb_9I",
-  "battles": 99111,
-  "wins": 59328,
-  "winRate": 59.86,
+  "battles": 99130,
+  "wins": 59349,
+  "winRate": 59.87,
   "avgDmg": 1873,
   "avgFrags": null,
   "surviveRate": null,
@@ -12,7 +12,7 @@
   "avgExp": 900,
   "maxExp": 3338,
   "maxFrags": 11,
-  "masterCount": 519,
+  "masterCount": 521,
   "vehiclesCount": 621,
-  "fetchedAt": "2026-12-22T04:30:14Z"
+  "fetchedAt": "2026-12-23T00:52:28Z"
 }

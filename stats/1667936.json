@@ -1,8 +1,8 @@
 {
   "accountId": 1667936,
   "nickname": "Weedman_Pro",
-  "battles": 67312,
-  "wins": 34834,
+  "battles": 67321,
+  "wins": 34839,
   "winRate": 51.75,
   "avgDmg": 1378,
   "avgFrags": null,
@@ -14,5 +14,5 @@
   "maxFrags": 9,
   "masterCount": 136,
   "vehiclesCount": 412,
-  "fetchedAt": "2026-12-22T04:32:00Z"
+  "fetchedAt": "2026-12-23T00:53:50Z"
 }

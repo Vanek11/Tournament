@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:29:34Z",
+  "generatedAt": "2026-12-25T03:34:13Z",
   "players": [
     {
       "accountId": 170363,
@@ -17,7 +17,7 @@
       "maxFrags": 11,
       "masterCount": 54,
       "vehiclesCount": 279,
-      "fetchedAt": "2026-12-24T09:35:40Z"
+      "fetchedAt": "2026-12-25T03:33:32Z"
     },
     {
       "accountId": 328441,
@@ -53,7 +53,7 @@
       "maxFrags": 9,
       "masterCount": 136,
       "vehiclesCount": 412,
-      "fetchedAt": "2026-12-24T09:35:52Z"
+      "fetchedAt": "2026-12-25T03:33:44Z"
     },
     {
       "accountId": 2213900,
@@ -94,8 +94,8 @@
     {
       "accountId": 2682543,
       "nickname": "Soind",
-      "battles": 78730,
-      "wins": 45049,
+      "battles": 78737,
+      "wins": 45053,
       "winRate": 57.22,
       "avgDmg": 1602,
       "avgFrags": null,
@@ -107,7 +107,7 @@
       "maxFrags": 11,
       "masterCount": 358,
       "vehiclesCount": 811,
-      "fetchedAt": "2026-12-23T00:52:18Z"
+      "fetchedAt": "2026-12-25T03:31:54Z"
     },
     {
       "accountId": 3046685,
@@ -215,7 +215,7 @@
       "maxFrags": 10,
       "masterCount": 59,
       "vehiclesCount": 103,
-      "fetchedAt": "2026-12-23T00:52:39Z"
+      "fetchedAt": "2026-12-25T03:32:19Z"
     },
     {
       "accountId": 23948104,
@@ -328,20 +328,20 @@
     {
       "accountId": 48487007,
       "nickname": "Citramon4",
-      "battles": 30597,
-      "wins": 17673,
-      "winRate": 57.76,
-      "avgDmg": 2259,
+      "battles": 30610,
+      "wins": 17683,
+      "winRate": 57.77,
+      "avgDmg": 2260,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 75.68,
-      "global_rating": 9753,
+      "global_rating": 9755,
       "avgExp": 875,
       "maxExp": 2880,
       "maxFrags": 10,
       "masterCount": 135,
-      "vehiclesCount": 238,
-      "fetchedAt": "2026-12-23T00:52:55Z"
+      "vehiclesCount": 239,
+      "fetchedAt": "2026-12-25T03:32:37Z"
     },
     {
       "accountId": 61780962,
@@ -382,20 +382,20 @@
     {
       "accountId": 67463356,
       "nickname": "CrazylFoxy",
-      "battles": 41587,
-      "wins": 22220,
+      "battles": 41589,
+      "wins": 22221,
       "winRate": 53.43,
       "avgDmg": 1518,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 66.55,
-      "global_rating": 8284,
+      "global_rating": 8283,
       "avgExp": 732,
       "maxExp": 2750,
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 397,
-      "fetchedAt": "2026-12-23T00:53:15Z"
+      "fetchedAt": "2026-12-25T03:33:02Z"
     },
     {
       "accountId": 70467784,

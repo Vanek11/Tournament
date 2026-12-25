@@ -1,18 +1,18 @@
 {
   "accountId": 48487007,
   "nickname": "Citramon4",
-  "battles": 30597,
-  "wins": 17673,
-  "winRate": 57.76,
-  "avgDmg": 2259,
+  "battles": 30610,
+  "wins": 17683,
+  "winRate": 57.77,
+  "avgDmg": 2260,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 75.68,
-  "global_rating": 9753,
+  "global_rating": 9755,
   "avgExp": 875,
   "maxExp": 2880,
   "maxFrags": 10,
   "masterCount": 135,
-  "vehiclesCount": 238,
-  "fetchedAt": "2026-12-23T00:52:55Z"
+  "vehiclesCount": 239,
+  "fetchedAt": "2026-12-25T03:32:37Z"
 }

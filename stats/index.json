@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T03:01:32Z",
+  "generatedAt": "2026-12-27T09:44:43Z",
   "players": [
     {
       "accountId": 170363,
@@ -40,8 +40,8 @@
     {
       "accountId": 1667936,
       "nickname": "Weedman_Pro",
-      "battles": 67329,
-      "wins": 34836,
+      "battles": 67330,
+      "wins": 34837,
       "winRate": 51.74,
       "avgDmg": 1378,
       "avgFrags": null,
@@ -53,7 +53,7 @@
       "maxFrags": 9,
       "masterCount": 136,
       "vehiclesCount": 412,
-      "fetchedAt": "2026-12-25T03:33:44Z"
+      "fetchedAt": "2026-12-27T09:44:15Z"
     },
     {
       "accountId": 2213900,
@@ -197,7 +197,7 @@
       "maxFrags": 11,
       "masterCount": 125,
       "vehiclesCount": 190,
-      "fetchedAt": "2026-12-26T17:00:53Z"
+      "fetchedAt": "2026-12-27T09:41:44Z"
     },
     {
       "accountId": 20778095,
@@ -467,7 +467,7 @@
       "maxFrags": 13,
       "masterCount": 244,
       "vehiclesCount": 405,
-      "fetchedAt": "2026-12-26T17:01:44Z"
+      "fetchedAt": "2026-12-27T09:42:40Z"
     },
     {
       "accountId": 90586270,

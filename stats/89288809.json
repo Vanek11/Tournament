@@ -1,8 +1,8 @@
 {
   "accountId": 89288809,
   "nickname": "New_KPuBou",
-  "battles": 50956,
-  "wins": 30681,
+  "battles": 50967,
+  "wins": 30687,
   "winRate": 60.21,
   "avgDmg": 2629,
   "avgFrags": null,
@@ -13,6 +13,6 @@
   "maxExp": 3432,
   "maxFrags": 13,
   "masterCount": 244,
-  "vehiclesCount": 405,
-  "fetchedAt": "2026-12-27T09:42:40Z"
+  "vehiclesCount": 406,
+  "fetchedAt": "2026-12-28T03:32:14Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:07:38Z",
+  "generatedAt": "2026-12-29T22:33:33Z",
   "players": [
     {
       "accountId": 170363,
@@ -364,20 +364,20 @@
     {
       "accountId": 63280344,
       "nickname": "11_vanek_11",
-      "battles": 57939,
-      "wins": 33402,
+      "battles": 57959,
+      "wins": 33413,
       "winRate": 57.65,
       "avgDmg": 1883,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 69.49,
-      "global_rating": 9331,
+      "global_rating": 9332,
       "avgExp": 842,
       "maxExp": 3671,
       "maxFrags": 10,
-      "masterCount": 262,
+      "masterCount": 263,
       "vehiclesCount": 511,
-      "fetchedAt": "2026-12-26T17:02:03Z"
+      "fetchedAt": "2026-12-29T22:10:16Z"
     },
     {
       "accountId": 67463356,
@@ -526,20 +526,20 @@
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32558,
-      "wins": 21055,
-      "winRate": 64.67,
+      "battles": 32616,
+      "wins": 21106,
+      "winRate": 64.71,
       "avgDmg": 2959,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 70.38,
-      "global_rating": 11982,
+      "global_rating": 11985,
       "avgExp": 1158,
       "maxExp": 3563,
       "maxFrags": 12,
-      "masterCount": 194,
-      "vehiclesCount": 276,
-      "fetchedAt": "2026-12-25T12:42:20Z"
+      "masterCount": 195,
+      "vehiclesCount": 277,
+      "fetchedAt": "2026-12-29T21:38:26Z"
     },
     {
       "accountId": 123578506,

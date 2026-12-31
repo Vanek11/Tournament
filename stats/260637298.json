@@ -1,18 +1,18 @@
 {
   "accountId": 260637298,
   "nickname": "Awessome_",
-  "battles": 6859,
-  "wins": 4085,
+  "battles": 6894,
+  "wins": 4106,
   "winRate": 59.56,
-  "avgDmg": 2947,
+  "avgDmg": 2949,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 77.46,
-  "global_rating": 9625,
-  "avgExp": 1056,
+  "hitsPercents": 77.44,
+  "global_rating": 9632,
+  "avgExp": 1055,
   "maxExp": 2843,
   "maxFrags": 9,
   "masterCount": 51,
-  "vehiclesCount": 86,
-  "fetchedAt": "2026-12-28T03:32:57Z"
+  "vehiclesCount": 87,
+  "fetchedAt": "2026-12-31T09:57:24Z"
 }

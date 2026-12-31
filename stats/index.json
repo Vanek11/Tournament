@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:29:48Z",
+  "generatedAt": "2026-12-31T09:58:56Z",
   "players": [
     {
       "accountId": 170363,
@@ -17,7 +17,7 @@
       "maxFrags": 11,
       "masterCount": 54,
       "vehiclesCount": 280,
-      "fetchedAt": "2026-12-31T01:29:09Z"
+      "fetchedAt": "2026-12-31T09:58:17Z"
     },
     {
       "accountId": 328441,
@@ -40,20 +40,20 @@
     {
       "accountId": 1667936,
       "nickname": "Weedman_Pro",
-      "battles": 67374,
-      "wins": 34866,
+      "battles": 67393,
+      "wins": 34876,
       "winRate": 51.75,
       "avgDmg": 1379,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 69.12,
-      "global_rating": 7190,
+      "global_rating": 7189,
       "avgExp": 718,
       "maxExp": 2942,
       "maxFrags": 9,
       "masterCount": 136,
       "vehiclesCount": 412,
-      "fetchedAt": "2026-12-30T13:19:08Z"
+      "fetchedAt": "2026-12-31T09:58:30Z"
     },
     {
       "accountId": 2213900,
@@ -71,7 +71,7 @@
       "maxFrags": 10,
       "masterCount": 120,
       "vehiclesCount": 295,
-      "fetchedAt": "2026-12-31T01:26:34Z"
+      "fetchedAt": "2026-12-31T09:55:56Z"
     },
     {
       "accountId": 2455009,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-23T00:50:44Z"
+      "fetchedAt": "2026-12-31T09:55:44Z"
     },
     {
       "accountId": 2682543,
@@ -202,20 +202,20 @@
     {
       "accountId": 20778095,
       "nickname": "TheVinchester",
-      "battles": 14953,
-      "wins": 8229,
-      "winRate": 55.03,
-      "avgDmg": 1413,
+      "battles": 14968,
+      "wins": 8238,
+      "winRate": 55.04,
+      "avgDmg": 1415,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 74.69,
-      "global_rating": 8170,
+      "global_rating": 8175,
       "avgExp": 654,
       "maxExp": 2942,
       "maxFrags": 10,
       "masterCount": 59,
-      "vehiclesCount": 103,
-      "fetchedAt": "2026-12-26T17:01:50Z"
+      "vehiclesCount": 105,
+      "fetchedAt": "2026-12-31T09:56:48Z"
     },
     {
       "accountId": 23948104,
@@ -557,7 +557,7 @@
       "maxFrags": 12,
       "masterCount": 115,
       "vehiclesCount": 287,
-      "fetchedAt": "2026-12-26T21:09:07Z"
+      "fetchedAt": "2026-12-31T09:57:12Z"
     },
     {
       "accountId": 126453902,
@@ -634,20 +634,20 @@
     {
       "accountId": 260637298,
       "nickname": "Awessome_",
-      "battles": 6859,
-      "wins": 4085,
+      "battles": 6894,
+      "wins": 4106,
       "winRate": 59.56,
-      "avgDmg": 2947,
+      "avgDmg": 2949,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 77.46,
-      "global_rating": 9625,
-      "avgExp": 1056,
+      "hitsPercents": 77.44,
+      "global_rating": 9632,
+      "avgExp": 1055,
       "maxExp": 2843,
       "maxFrags": 9,
       "masterCount": 51,
-      "vehiclesCount": 86,
-      "fetchedAt": "2026-12-28T03:32:57Z"
+      "vehiclesCount": 87,
+      "fetchedAt": "2026-12-31T09:57:24Z"
     }
   ]
 }

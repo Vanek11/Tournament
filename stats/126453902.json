@@ -1,18 +1,18 @@
 {
   "accountId": 126453902,
   "nickname": "qDanya",
-  "battles": 13853,
-  "wins": 8959,
-  "winRate": 64.67,
-  "avgDmg": 3574,
+  "battles": 13868,
+  "wins": 8973,
+  "winRate": 64.7,
+  "avgDmg": 3573,
   "avgFrags": null,
   "surviveRate": null,
-  "hitsPercents": 77.45,
-  "global_rating": 11558,
+  "hitsPercents": 77.44,
+  "global_rating": 11559,
   "avgExp": 1182,
   "maxExp": 2990,
   "maxFrags": 11,
   "masterCount": 93,
-  "vehiclesCount": 137,
-  "fetchedAt": "2026-12-26T17:00:28Z"
+  "vehiclesCount": 138,
+  "fetchedAt": "2026-12-31T19:07:44Z"
 }

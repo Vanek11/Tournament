@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:11:58Z",
+  "generatedAt": "2027-01-01T01:47:10Z",
   "players": [
     {
       "accountId": 170363,
@@ -89,7 +89,7 @@
       "maxFrags": 9,
       "masterCount": 137,
       "vehiclesCount": 417,
-      "fetchedAt": "2026-12-31T09:55:44Z"
+      "fetchedAt": "2027-01-01T01:44:10Z"
     },
     {
       "accountId": 2682543,
@@ -161,7 +161,7 @@
       "maxFrags": 11,
       "masterCount": 521,
       "vehiclesCount": 621,
-      "fetchedAt": "2026-12-31T19:08:55Z"
+      "fetchedAt": "2027-01-01T01:45:01Z"
     },
     {
       "accountId": 17864806,
@@ -184,20 +184,20 @@
     {
       "accountId": 20705422,
       "nickname": "kalkylatorWN8_SST",
-      "battles": 14868,
-      "wins": 9449,
+      "battles": 14874,
+      "wins": 9452,
       "winRate": 63.55,
-      "avgDmg": 3312,
+      "avgDmg": 3313,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 80.45,
-      "global_rating": 11306,
+      "hitsPercents": 80.46,
+      "global_rating": 11307,
       "avgExp": 1174,
       "maxExp": 3273,
       "maxFrags": 11,
       "masterCount": 125,
       "vehiclesCount": 190,
-      "fetchedAt": "2026-12-29T05:48:00Z"
+      "fetchedAt": "2027-01-01T01:44:17Z"
     },
     {
       "accountId": 20778095,
@@ -233,7 +233,7 @@
       "maxFrags": 10,
       "masterCount": 71,
       "vehiclesCount": 345,
-      "fetchedAt": "2026-12-31T19:11:56Z"
+      "fetchedAt": "2027-01-01T01:47:08Z"
     },
     {
       "accountId": 24040492,
@@ -328,10 +328,10 @@
     {
       "accountId": 48487007,
       "nickname": "Citramon4",
-      "battles": 30688,
-      "wins": 17735,
+      "battles": 30702,
+      "wins": 17743,
       "winRate": 57.79,
-      "avgDmg": 2262,
+      "avgDmg": 2263,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 75.71,
@@ -341,7 +341,7 @@
       "maxFrags": 10,
       "masterCount": 135,
       "vehiclesCount": 239,
-      "fetchedAt": "2026-12-28T03:32:39Z"
+      "fetchedAt": "2027-01-01T01:45:33Z"
     },
     {
       "accountId": 61780962,
@@ -395,7 +395,7 @@
       "maxFrags": 8,
       "masterCount": 106,
       "vehiclesCount": 397,
-      "fetchedAt": "2026-12-30T03:53:18Z"
+      "fetchedAt": "2027-01-01T01:45:59Z"
     },
     {
       "accountId": 70467784,
@@ -436,10 +436,10 @@
     {
       "accountId": 76905788,
       "nickname": "DuT9l_4epHo6blJl9l",
-      "battles": 24160,
-      "wins": 12655,
-      "winRate": 52.38,
-      "avgDmg": 1728,
+      "battles": 24161,
+      "wins": 12653,
+      "winRate": 52.37,
+      "avgDmg": 1729,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.92,
@@ -449,25 +449,25 @@
       "maxFrags": 12,
       "masterCount": 84,
       "vehiclesCount": 308,
-      "fetchedAt": "2026-12-31T01:27:36Z"
+      "fetchedAt": "2027-01-01T01:44:55Z"
     },
     {
       "accountId": 89288809,
       "nickname": "New_KPuBou",
-      "battles": 50967,
-      "wins": 30687,
+      "battles": 50993,
+      "wins": 30703,
       "winRate": 60.21,
       "avgDmg": 2629,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.86,
-      "global_rating": 11389,
+      "global_rating": 11390,
       "avgExp": 1007,
       "maxExp": 3432,
       "maxFrags": 13,
       "masterCount": 244,
-      "vehiclesCount": 406,
-      "fetchedAt": "2026-12-28T03:32:14Z"
+      "vehiclesCount": 409,
+      "fetchedAt": "2027-01-01T01:45:08Z"
     },
     {
       "accountId": 90586270,
@@ -521,25 +521,25 @@
       "maxFrags": 10,
       "masterCount": 103,
       "vehiclesCount": 296,
-      "fetchedAt": "2026-12-31T01:29:34Z"
+      "fetchedAt": "2027-01-01T01:46:55Z"
     },
     {
       "accountId": 121158863,
       "nickname": "JIauM",
-      "battles": 32618,
-      "wins": 21107,
+      "battles": 32643,
+      "wins": 21123,
       "winRate": 64.71,
-      "avgDmg": 2959,
+      "avgDmg": 2960,
       "avgFrags": null,
       "surviveRate": null,
-      "hitsPercents": 70.38,
-      "global_rating": 11985,
+      "hitsPercents": 70.39,
+      "global_rating": 11986,
       "avgExp": 1158,
       "maxExp": 3563,
       "maxFrags": 12,
-      "masterCount": 195,
-      "vehiclesCount": 277,
-      "fetchedAt": "2026-12-30T13:14:27Z"
+      "masterCount": 196,
+      "vehiclesCount": 278,
+      "fetchedAt": "2027-01-01T01:43:26Z"
     },
     {
       "accountId": 123578506,

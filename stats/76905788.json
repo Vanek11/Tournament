@@ -1,10 +1,10 @@
 {
   "accountId": 76905788,
   "nickname": "DuT9l_4epHo6blJl9l",
-  "battles": 24160,
-  "wins": 12655,
-  "winRate": 52.38,
-  "avgDmg": 1728,
+  "battles": 24161,
+  "wins": 12653,
+  "winRate": 52.37,
+  "avgDmg": 1729,
   "avgFrags": null,
   "surviveRate": null,
   "hitsPercents": 68.92,
@@ -14,5 +14,5 @@
   "maxFrags": 12,
   "masterCount": 84,
   "vehiclesCount": 308,
-  "fetchedAt": "2026-12-31T01:27:36Z"
+  "fetchedAt": "2027-01-01T01:44:55Z"
 }

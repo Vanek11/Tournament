@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:44:36Z",
+  "generatedAt": "2027-01-02T17:40:16Z",
   "players": [
     {
       "accountId": 170363,
@@ -454,20 +454,20 @@
     {
       "accountId": 89288809,
       "nickname": "New_KPuBou",
-      "battles": 50993,
-      "wins": 30703,
-      "winRate": 60.21,
+      "battles": 51009,
+      "wins": 30718,
+      "winRate": 60.22,
       "avgDmg": 2629,
       "avgFrags": null,
       "surviveRate": null,
       "hitsPercents": 68.86,
-      "global_rating": 11390,
+      "global_rating": 11391,
       "avgExp": 1007,
       "maxExp": 3432,
       "maxFrags": 13,
-      "masterCount": 244,
+      "masterCount": 245,
       "vehiclesCount": 409,
-      "fetchedAt": "2027-01-01T01:45:08Z"
+      "fetchedAt": "2027-01-02T17:38:11Z"
     },
     {
       "accountId": 90586270,
